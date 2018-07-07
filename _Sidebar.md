@@ -1,8 +1,11 @@
 # [Intro](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki)
 + [Why](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Why)
 + [Editors](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Editors)
-+ [main()](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/main())
-  + [main() Part 2](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/main()----part-2)
++ [main() part 0](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/main())
+  + [main() part 1](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/main()----part-2)
 + [Docs](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Docs)
 + [Stupid Git!!!](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Stupid-git!!)
++ [Argument Clinic part 0](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/ArgumentClinic-part-0)
+  + [Argument Clinic part 1](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/ArgumentClinic-part-1)
+  + [Argument Clinic part 2](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/ArgumentClinic-part-2)
 
