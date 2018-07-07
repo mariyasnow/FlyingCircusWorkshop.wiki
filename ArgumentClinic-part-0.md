@@ -5,7 +5,7 @@ Argparse, I’d like to have an argument
 ```python
 #################
 # @file - ArgumentClinic.py
-# @author - Mariya Snow <mariya.snow@avg.com>
+# @author - Mariya Snow <mariyavsnow@gmail.com>
 # @brief - Demo argparse
 # @usage
 '''bash-3.2$ python ArgumentClinic.py -c
