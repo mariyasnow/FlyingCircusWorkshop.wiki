@@ -1,8 +1,9 @@
-String Manipulation
+Objects in Python
 ---
-Working with parsing text in python 
-* Note python3 solved a lot of unicode fun
-* stdlib is great even if it's json or xml
+* Sets
+* Lists 
+* Strings
+* Dicts
 
 ```python
 #################                                                                                                                                                                                           
