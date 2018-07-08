@@ -1,9 +1,12 @@
 Objects in Python
 ---
-* Sets
-* Lists 
-* Strings
-* Dicts
+0. Sets and Lists 
+1. Strings
+2. Dicts
+
+ Note: 
+* python3 solved a lot of unicode fun
+* stdlib is great even if it's json or xml
 
 ```python
 #################                                                                                                                                                                                           
