@@ -9,3 +9,7 @@
 + [Argument Clinic part 0](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/ArgumentClinic-part-0)
   + [Argument Clinic part 1](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/ArgumentClinic-part-1)
   + [Argument Clinic part 2](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/ArgumentClinic-part-2)
++ [Words that give me confidence part 0](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Words-that-give-me-confidence-part-0)
+  + [Words that give me confidence part 1](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Words-that-give-me-confidence-part-1)
+  + [Words that give me confidence part 2](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Words-that-give-me-confidence-part-2)
+  + [Words that give me confidence part 3](https://github.com/mariyasnow/FlyingCircusWorkshop/wiki/Words-that-give-me-confidence-part-3)
