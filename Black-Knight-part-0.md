@@ -77,7 +77,7 @@ Black Knight: Running away, eh? You yellow bastards! Come back here and take wha
 def main():
 ```
 `  Cleese = BlackKnight()`
->initializing the object
+>Cleese becomes the Black Knight
 
 ```python
   Cleese.stand_still()
