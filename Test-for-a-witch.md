@@ -10,6 +10,10 @@ Unit Tests
 
 BDFL credits well tested code to enable Instagrams quick adoption of python3
 
+
+[![](https://img.youtube.com/vi/zrzMhU_4m-g/hqdefault.jpg)](https://www.youtube.com/watch?v=zrzMhU_4m-g)
+
+
 Let's take this class with useless comments
 ----
 
